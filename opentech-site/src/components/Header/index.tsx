@@ -18,13 +18,8 @@ const Header: React.FC = () => {
       <header className="site-header">
         <div className="main-header">
           <div className="logo-header">
-            <a href="/" className="before-go">
-              <img 
-                src="https://opentechgr.com.br/wp-content/themes/opentech-2.0/images/logo.svg" 
-                alt="Logotipo" 
-                width="215" 
-                height="35"
-              />
+            <a href="/" className="logo-text">
+              Comando Truck
             </a>
           </div>
           
